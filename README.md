@@ -1,0 +1,10 @@
+
+rooftop (0)
+ ├─ clean → lab (+1)
+ │    ├─ clean → dock-high (+2) ─┬─ clean → approved   (+3)
+ │    │                          └─ grim  → edits      (+1)
+ │    └─ grim  → dock-mid  (0)  ─┬─ clean → edits      (+1)
+ └─ grim  → alley (-1)           └─ grim  → revisions  (-1)
+      ├─ clean → dock-mid  (0)
+      └─ grim  → dock-low (-2) ──┬─ clean → revisions  (-1)
+                                 └─ grim  → denied     (-3)
